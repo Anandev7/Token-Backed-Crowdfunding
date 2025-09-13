@@ -1,0 +1,16 @@
+[package]
+name = "token-backed-crowdfunding"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0xa8cc043ad833e038eb29a7cde80c26d113ad049684428edaab2e43bb9a17ce35"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
